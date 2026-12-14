@@ -1,0 +1,328 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap');
+
+body {
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ background-color:  #061811;
+ margin: 0; /* Prevents unwanted default browser spacing */
+}
+
+
+
+ #adminentrance {
+ text-decoration: none;
+  padding: 13px 28px;
+ border-radius: 8px;
+ border: 1px solid #d4af37;
+ background-color: #061811;
+ color: #d4af37;
+  cursor: pointer;
+  display: block;
+  text-align: center;
+ }
+
+#firstnav {
+ padding: 16px 28px;
+ width: 1000px;
+ height: 100px;
+ color: white;
+ background-color: #0b0b0b;
+ border: 1px solid rgba(212, 175, 55, 0.45);
+ border-radius: 14px;
+ align-items: center;
+ position: fixed; /* Keeps navbar at the top */
+ top: 10px;       /* Gives it a nice gap from the absolute top of the screen */
+ display: flex;
+ z-index: 100;    /* Ensures the navbar stays on top of images when scrolling */
+}
+
+.luxury-hero {
+  margin-top: 215px;
+  text-align: center;
+  max-width: 780px;
+  margin: 155px auto 35px;
+  padding: 0 20px;
+}
+
+.hero-tag {
+  color: #d4af37;
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.luxury-hero h1 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 3.2rem;
+  color: #ffffff;
+  margin: 0 0 14px;
+  line-height: 1.15;
+}
+
+.hero-sub {
+  color: #cfc9bc;
+  font-size: 1rem;
+  margin: 0 auto 28px;
+  max-width: 580px;
+}
+
+.hero-cta-group {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.gold-cta {
+  background-color: #d4af37;
+  color: #061811;
+  padding: 13px 28px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.outline-cta {
+  border: 1px solid #d4af37;
+  color: #d4af37;
+  padding: 13px 28px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 14px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+
+.showcase-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  max-width: 1100px;
+  padding: 0 20px;
+}
+
+.showcase-card {
+  position: relative; /* Anchor for the floating gold badge */
+  background-color: #0a2017;
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  border-radius: 14px;
+  overflow: hidden;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.showcase-card:hover {
+  transform: translateY(-6px);
+  border-color: #d4af37;
+}
+
+.showcase-badge {
+  position: absolute; /* Pins inside the top-left corner of .showcase-card */
+  top: 14px;
+  left: 14px;
+  background-color: rgba(6, 24, 17, 0.9);
+  color: #d4af37;
+  border: 1px solid #d4af37;
+  padding: 5px 12px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  border-radius: 4px;
+  z-index: 2;
+}
+
+.showcase-card img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover; /* Prevents faces or dresses from stretching */
+  display: block;
+}
+
+.showcase-title {
+  margin: 0;
+  padding: 16px;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.25rem;
+  color: #f8f6f0;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+
+
+.showcase-grid a {
+  padding: 13px 28px;
+ background-color: black;
+ color: #d4af37;
+ padding: 10px 30px;
+ text-decoration: none;
+ font-size: 14px;
+ font-weight: 500;
+ border: 1px solid #d4af37;
+ border-radius: 6px;
+ text-align: center;
+ position: relative;
+ left: 25em;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+#firstnav:hover {
+ color: white;
+ background-color: black;
+ box-shadow: 0 0 35px rgba(255, 223, 0, 0.5);
+}
+
+#logo {
+font-size: 1.5rem;
+font-family: 'Cormorant Garamond', Georgia, serif;
+letter-spacing: 2px;
+color: #d4af37;
+text-transform: uppercase;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+
+.controlnav {
+text-decoration: none;
+color: white;
+font-size: 30px;
+cursor: pointer;
+}
+
+.controlnav:hover {
+  color: gold;
+  text-decoration: underline;
+}
+
+#firstnav ul {
+ display: flex; /* Makes your nav links sit horizontally instead of stacked */
+ gap: 20px;
+ list-style: none;
+ margin-left: auto;
+}
+
+#quickcontrol {
+  margin-top: 40px;
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  background-color: #d4af37;
+  box-shadow: 0 0 50em gold;
+  border-radius: 11px;
+}
+
+#quickcontrol a:hover {
+ transform: translateY(-6px);
+ transform: scale(1.08);
+}
+
+
+#quickcontrol h3 {
+  font-size: 30px;
+  padding: 20px;
+  background-color: black;
+  border-radius: 9px;
+  font-family: fantasy;
+  color: #ffdf00;
+  text-shadow: 
+    0 0 8px rgba(255, 223, 0, 0.8),
+    0 0 20px rgba(255, 223, 0, 0.6),
+    0 0 40px rgba(255, 223, 0, 0.4); 
+}
+
+#almosttofooter {
+  color: #d4af37;
+  font-size: 25px;
+  padding: 10px;
+  background-color: #061811;
+  border: 1px solid #d4af37;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+#qcontact {
+  text-decoration: none;
+  padding: 13px 28px;
+ border-radius: 8px;
+ border: 1px solid #d4af37;
+ background-color: #061811;
+ color: #d4af37;
+  cursor: pointer;
+  z-index: 100;
+  display: block;
+  text-align: center;
+}
+
+#luxury-preloader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #061811; /* Deep luxury emerald */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 99999;
+  transition: opacity 0.7s ease, visibility 0.7s ease;
+}
+
+#luxury-preloader.fade-out {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.loader-content {
+  text-align: center;
+}
+
+.loader-brand {
+  display: block;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  color: #d4af37;
+  font-size: 1.6rem;
+  letter-spacing: 5px;
+  margin-bottom: 14px;
+  animation: pulseFade 1.4s ease-in-out infinite alternate;
+}
+
+.loader-line {
+  width: 180px;
+  height: 2px;
+  background: rgba(212, 175, 55, 0.2);
+  margin: 0 auto;
+  overflow: hidden;
+  position: relative;
+}
+
+.loader-line::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 0%;
+  background-color: #d4af37;
+  animation: expandGold 1.2s ease-out forwards;
+}
+
+@keyframes expandGold {
+  to { width: 100%; }
+}
+
+@keyframes pulseFade {
+  from { opacity: 0.6; }
+  to { opacity: 1; }
+}
+
+.showcase-card img {
+  transition: opacity 0.45s ease;
+}

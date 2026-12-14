@@ -1,0 +1,128 @@
+body {
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ background-color: #061811;
+ margin: 0; /* Prevents unwanted default browser spacing */
+}
+
+#firstnav {
+ padding: 16px 28px;
+ width: 1000px;
+ height: 100px;
+ color: white;
+ background-color: #0b0b0b;
+ border: 1px solid rgba(212, 175, 55, 0.45);
+ border-radius: 14px;
+ align-items: center;
+ position: fixed; /* Keeps navbar at the top */
+ top: 10px;       /* Gives it a nice gap from the absolute top of the screen */
+ display: flex;
+ z-index: 100;    /* Ensures the navbar stays on top of images when scrolling */
+}
+
+#firstnav:hover {
+ color: white;
+ background-color: black;
+ box-shadow: 0 0 35px rgba(255, 223, 0, 0.5);
+}
+
+#logo {
+font-size: 1.5rem;
+font-family: 'Cormorant Garamond', Georgia, serif;
+letter-spacing: 2px;
+color: #d4af37;
+text-transform: uppercase;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+
+
+.controlnav {
+text-decoration: none;
+color: white;
+font-size: 30px;
+cursor: pointer;
+}
+
+.controlnav:hover {
+  color: gold;
+  text-decoration: underline;
+}
+
+
+#firstnav ul {
+ position: absolute;
+ right: 10px;
+ display: flex; /* Makes your nav links sit horizontally instead of stacked */
+ gap: 20px;
+ list-style: none;
+}
+
+#connectcontainer {
+ margin-top: 170px;
+ padding: 20px;
+ background-color: #0a2017;
+ border: 1px solid rgba(212, 175, 55, 0.4);
+ border-radius: 30px;
+ color: white;
+ text-align: center;
+ font-family: arial;
+}
+
+#connectcontainer:hover {
+ box-shadow: 0 0 10px rgba(212, 175, 55, 0.4);
+}
+
+#connectcontainer img {
+ width: 100%;
+ max-width: 520px;
+ height: auto;
+ object-fit: contain;
+ border-radius: 15px;
+ border: 5px solid white;
+}
+
+.contact-card a {
+  display: inline-block;
+  padding: 14px 28px;
+  margin: 8px 0;
+  border: 1px solid #d4af37;
+  border-radius: 8px;
+  font-size: 18px;
+  color: #ffdf00;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 30px;
+}
+
+
+
+.contact-card a:hover {
+  text-shadow: 0 0 50px rgba(212, 175, 55, 0.4);
+}
+
+#custom-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 20px;
+  height: 20px;
+  padding: 12px;
+  border-radius: 50%;
+  border: 3px solid #ffdf00;
+  background-color: rgba(255, 223, 0, 0.15);
+  box-shadow: 0 0 12px rgba(255, 223, 0, 0.6);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 99999;
+  transition: width 0.2s ease, height 0.2s ease, border-color 0.2s ease;
+}
+
+#custom-cursor.hover-active {
+  width: 34px;
+  height: 34px;
+  border-color: #25D366;
+  background-color: rgba(37, 211, 102, 0.2);
+}

@@ -1,0 +1,307 @@
+body {
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ background-color: #061811;
+ margin: 0; /* Prevents unwanted default browser spacing */
+}
+
+#firstnav {
+ padding: 16px 28px;
+ width: 1000px;
+ height: 100px;
+ color: white;
+ background-color: #0b0b0b;
+ border: 1px solid rgba(212, 175, 55, 0.45);
+ border-radius: 14px;
+ align-items: center;
+ position: fixed; /* Keeps navbar at the top */
+ top: 10px;       /* Gives it a nice gap from the absolute top of the screen */
+ display: flex;
+ z-index: 100;    /* Ensures the navbar stays on top of images when scrolling */
+}
+
+#firstnav:hover {
+ color: white;
+ background-color: black;
+ box-shadow: 0 0 35px rgba(255, 223, 0, 0.5);
+}
+
+#logo {
+font-size: 1.5rem;
+font-family: 'Cormorant Garamond', Georgia, serif;
+letter-spacing: 2px;
+color: #d4af37;
+text-transform: uppercase;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+
+
+.controlnav {
+text-decoration: none;
+color: white;
+font-size: 30px;
+cursor: pointer;
+}
+
+.controlnav:hover {
+  color: gold;
+  text-decoration: underline;
+}
+
+
+#firstnav ul {
+ position: absolute;
+ right: 10px;
+ display: flex; /* Makes your nav links sit horizontally instead of stacked */
+ gap: 20px;
+ list-style: none;
+}
+
+/* ==========================================================================
+   COLLECTION CONTENT CSS ONLY (No Nav or Body Styles)
+   ========================================================================== */
+#demosection {
+  margin-top: 165px;
+  width: 90%;
+  max-width: 1000px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+#demosection h1 {
+  font-size: 2.6rem;
+  margin-bottom: 12px;
+  font-family: 'Cormorant Garamond', serif;
+}
+
+#heroicspan {
+  color: #ffdf00;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.brand-subtitle {
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin-top: 0;
+  margin-bottom: 30px;
+  background-color: rgba(0, 0, 0, 0.45);
+  padding: 10px 22px;
+  border-radius: 25px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.controls-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+}
+
+.category-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.filter-btn {
+  background-color: #0a2017;;
+  color: #0a2017;;
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  padding: 10px 22px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: #d4af37;
+  color: #061811;
+  border-color: #d4af37;
+  transform: translateY(-2px);
+}
+
+#shop-search {
+  width: 100%;
+  max-width: 500px;
+  padding: 15px 25px;
+  font-size: 15px;
+  color: white;
+  background: #0a2017;
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  border-radius: 8px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+#shop-search:focus {
+  border-color: #ffdf00;
+  box-shadow: 0 0 15px rgba(255, 223, 0, 0.5);
+}
+
+#catalog-section {
+  width: 90%;
+  max-width: 1200px;
+  margin: 45px 0 60px;
+  color: white;
+  text-align: center;
+}
+
+#product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 30px;
+  width: 100%;
+}
+
+.product-card {
+  background-color: #0a2017;
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  border-radius: 14px;
+  overflow: hidden;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-10px);
+  border-color: #ffdf00;
+}
+
+.card-img-wrapper {
+  position: relative;
+  width: 100%;
+  height: 340px;
+  overflow: hidden;
+  background-color: #111;
+}
+
+.luxury-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background-color: black;
+  color: #ffdf00;
+  border: 2px solid #ffdf00;
+  padding: 5px 12px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  border-radius: 20px;
+  z-index: 2;
+  text-transform: uppercase;
+}
+
+.card-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.product-card:hover .card-img-wrapper img {
+  transform: scale(1.08);
+}
+
+.card-details {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.4rem;
+  color: #ffffff;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  flex-grow: 1;
+}
+
+.card-details h3 {
+  font-size: 1.3rem;
+  margin: 0;
+}
+
+.price {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ffdf00;
+  margin: 0;
+}
+
+.buy-whatsapp {
+  width: 100%;
+  background-color: #d4af37;
+  color: #061811;
+  text-decoration: none;
+  padding: 12px 0;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 6px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.buy-whatsapp:hover {
+  background-color: #128C7E;
+  transform: scale(1.03);
+}
+
+#connect-section {
+  width: 90%;
+  max-width: 1000px;
+  margin-bottom: 60px;
+}
+
+.connect-box {
+  background: #0a2017;
+  color: white;
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  border-radius: 14px;
+  padding: 35px 25px;
+  text-align: center;
+}
+
+.connect-box h2 {
+  color: #ffdf00;
+  margin-top: 0;
+}
+
+.social-pills {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.pill-btn {
+  background-color: white;
+  color: black;
+  padding: 12px 24px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.pill-btn:hover {
+  background-color: #ffdf00;
+  transform: translateY(-3px);
+}
+
+.wa-pill {
+  background-color: #25D366;
+  color: white;
+}
+

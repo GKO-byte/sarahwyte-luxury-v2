@@ -1,0 +1,277 @@
+body {
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ background-color: #061811;
+ margin: 0; /* Prevents unwanted default browser spacing */
+}
+
+#firstnav {
+ padding: 16px 28px;
+ width: 1000px;
+ height: 100px;
+ color: white;
+ background-color: #0b0b0b;
+ border: 1px solid rgba(212, 175, 55, 0.45);
+ border-radius: 14px;
+ align-items: center;
+ position: fixed; /* Keeps navbar at the top */
+ top: 10px;       /* Gives it a nice gap from the absolute top of the screen */
+ display: flex;
+ z-index: 100;    /* Ensures the navbar stays on top of images when scrolling */
+}
+
+#firstnav:hover {
+ color: white;
+ background-color: black;
+ box-shadow: 0 0 35px rgba(255, 223, 0, 0.5);
+}
+
+#logo {
+font-size: 1.5rem;
+font-family: 'Cormorant Garamond', Georgia, serif;
+letter-spacing: 2px;
+color: #d4af37;
+text-transform: uppercase;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+
+.controlnav {
+text-decoration: none;
+color: white;
+font-size: 30px;
+cursor: pointer;
+}
+
+.controlnav:hover {
+  color: gold;
+  text-decoration: underline;
+}
+
+
+#firstnav ul {
+ position: absolute;
+ right: 10px;
+ display: flex; /* Makes your nav links sit horizontally instead of stacked */
+ gap: 20px;
+ list-style: none;
+}
+
+@import url('https://googleapis.com');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #061811;
+  color: #f8f6f0;
+  font-family: 'Montserrat', sans-serif;
+  line-height: 1.6;
+}
+
+/* HERO SECTION */
+.about-hero {
+  text-align: center;
+  max-width: 780px;
+  margin: 155px auto 45px;
+  padding: 0 20px;
+}
+
+.gold-kicker {
+  color: #d4af37;
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.about-hero h1 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 3.1rem;
+  color: #ffffff;
+  margin: 0 0 14px;
+  line-height: 1.15;
+}
+
+.about-lead {
+  color: #cfc9bc;
+  font-size: 15px;
+  max-width: 620px;
+  margin: 0 auto;
+}
+
+/* 2-COLUMN FOUNDER STORY GRID */
+.story-grid {
+  max-width: 1100px;
+  margin: 0 auto 55px;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  gap: 32px;
+  align-items: stretch;
+}
+
+.story-image-frame {
+  background-color: #0a2017;
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  border-radius: 14px;
+  padding: 14px;
+  text-align: center;
+}
+
+.story-image-frame img {
+  width: 100%;
+  height: 440px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 10px;
+  display: block;
+}
+
+.frame-caption {
+  display: block;
+  margin-top: 12px;
+  font-size: 11px;
+  letter-spacing: 2.5px;
+  color: #d4af37;
+}
+
+.story-text-card {
+  background-color: #0a2017;
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  border-radius: 14px;
+  padding: 36px 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.story-text-card h2 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  color: #d4af37;
+  font-size: 2rem;
+  margin: 0 0 16px;
+}
+
+.story-text-card p {
+  color: #dcd6ca;
+  font-size: 15px;
+  margin: 0 0 16px;
+}
+
+.founder-signature {
+  margin-top: 14px;
+  padding-left: 16px;
+  border-left: 2px solid #d4af37;
+}
+
+.founder-signature strong {
+  display: block;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.5rem;
+  color: #d4af37;
+}
+
+.founder-signature span {
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #b8b8b8;
+}
+
+/* 3-COLUMN VALUES GRID */
+.values-grid {
+  max-width: 1100px;
+  margin: 0 auto 55px;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.value-card {
+  background-color: #0a2017;
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  border-radius: 14px;
+  padding: 30px 24px;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.value-card:hover {
+  transform: translateY(-5px);
+  border-color: #d4af37;
+}
+
+.value-num {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  color: #d4af37;
+  font-size: 1.6rem;
+  font-weight: 700;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.value-card h3 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  color: #ffffff;
+  font-size: 1.45rem;
+  margin: 0 0 10px;
+}
+
+.value-card p {
+  color: #c7c1b5;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* BOTTOM CTA BANNER */
+.about-cta-banner {
+  max-width: 1060px;
+  margin: 0 auto 70px;
+  padding: 45px 25px;
+  background: linear-gradient(145deg, #0b241a, #05120d);
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  border-radius: 14px;
+  text-align: center;
+}
+
+.about-cta-banner h2 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 2.2rem;
+  color: #ffffff;
+  margin: 0 0 22px;
+}
+
+.gold-cta {
+  display: inline-block;
+  background-color: #d4af37;
+  color: #061811;
+  padding: 14px 32px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  transition: background-color 0.25s ease;
+}
+
+.gold-cta:hover {
+  background-color: #ebd073;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 850px) {
+  .story-grid,
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-hero h1 {
+    font-size: 2.3rem;
+  }
+}

@@ -1,0 +1,234 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+@media (max-width: 768px) {
+  #firstnav {
+    position: relative !important;
+    top: 10px !important;
+    left: 0 !important;
+    transform: none !important;
+    width: 94% !important;
+    min-width: 0 !important;
+    max-width: 94% !important;
+    height: auto !important;
+    margin: 0 auto !important;
+    padding: 14px 12px !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 10px !important;
+  }
+
+   #logo {
+    order: 1 !important;
+    font-size: 1.3rem !important;
+    text-align: center !important;
+    margin: 0 !important;
+  }
+
+  #controlpannel {
+    order: 2 !important;
+    position: static !important;
+    height: auto !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    gap: 10px !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .controlnav {
+    font-size: 13px !important;
+    padding: 6px 10px !important;
+  }
+
+  .showcase-grid,
+  .story-grid,
+  .values-grid,
+  .contact-grid,
+  .price-edit-group {
+    grid-template-columns: 1fr !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    padding: 0 14px !important;
+  }
+
+    /* 2-Column Boutique Product Grid on Mobile */
+  #product-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 12px !important;
+    padding: 0 12px !important;
+  }
+
+  .product-card {
+    border-radius: 10px !important;
+    padding: 0 !important;
+    height: auto !important;
+    min-height: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: space-between !important;
+    overflow: hidden !important;
+  }
+
+  .product-card > div:first-of-type,
+  .card-img-wrap,
+  .image-container {
+    height: 185px !important;
+    min-height: 0 !important;
+    overflow: hidden !important;
+    position: relative !important;
+  }
+
+  .product-card img {
+    height: 185px !important;
+    width: 100% !important;
+    object-fit: cover !important;
+    object-position: top !important;
+    display: block !important;
+  }
+
+  /* Compact top badge so it never covers the model's head */
+  .product-card span,
+  .category-badge,
+  .card-badge {
+    font-size: 8px !important;
+    padding: 3px 8px !important;
+    border-width: 1px !important;
+    letter-spacing: 0.5px !important;
+    top: 6px !important;
+    left: 6px !important;
+    max-width: 85% !important;
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+  }
+
+  .product-card > div:last-of-type,
+  .card-details {
+    padding: 10px 8px 12px !important;
+    height: auto !important;
+  }
+
+  .product-card h3 {
+    font-size: 13px !important;
+    line-height: 1.3 !important;
+    margin: 0 0 6px !important;
+    display: -webkit-box !important;
+    -webkit-line-clamp: 2 !important;
+    line-clamp: 2 !important;
+    -webkit-box-orient: vertical !important;
+    overflow: hidden !important;
+  }
+
+  .product-card p,
+  .card-price {
+    font-size: 14px !important;
+    margin: 0 0 8px !important;
+  }
+
+  .product-card a,
+  .buy-whatsapp {
+    font-size: 10px !important;
+    padding: 8px 6px !important;
+    letter-spacing: 0.5px !important;
+    width: 100% !important;
+    margin: 0 !important;
+    display: block !important;
+    text-align: center !important;
+  }
+
+
+
+
+  .showcase-card,
+  .product-card,
+  .panel-box,
+  #connectcontainer,
+  .story-text-card,
+  .atelier-info-card,
+  .inquiry-form-card {
+    width: 100% !important;
+    min-width: 0 !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+
+  h1 {
+    font-size: 2rem !important;
+  }
+
+  h2 {
+    font-size: 1.5rem !important;
+  }
+    #quickcontrol {
+    width: 94% !important;
+    min-width: 0 !important;
+    max-width: 94% !important;
+    height: auto !important;
+    margin: 20px auto !important;
+    padding: 16px 12px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 10px !important;
+  }
+
+  #quickcontrol a {
+    width: 100% !important;
+    text-align: center !important;
+  }
+
+  #inputbox {
+    width: 94% !important;
+    min-width: 0 !important;
+    max-width: 94% !important;
+    margin: 20px auto !important;
+    padding: 24px 16px !important;
+  }
+
+  .inputs,
+  #source,
+  #password {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+  }
+
+    .contact-card {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    margin: 8px 0 !important;
+    padding: 0 !important;
+    text-align: center !important;
+  }
+
+  .contact-card a {
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    font-size: 15px !important;
+    padding: 12px 14px !important;
+    margin: 6px 0 !important;
+    white-space: normal !important;
+    overflow-wrap: break-word !important;
+    word-break: break-word !important;
+    text-align: center !important;
+  }
+
+  
+
+}

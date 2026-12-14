@@ -1,0 +1,173 @@
+body {
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ background-color: #061811;
+ margin: 0; /* Prevents unwanted default browser spacing */
+}
+
+#firstnav {
+ padding: 16px 28px;
+ width: 1000px;
+ height: 100px;
+ color: white;
+ background-color: #0b0b0b;
+ border: 1px solid rgba(212, 175, 55, 0.45);
+ border-radius: 14px;
+ align-items: center;
+ position: fixed; /* Keeps navbar at the top */
+ top: 10px;       /* Gives it a nice gap from the absolute top of the screen */
+ display: flex;
+ z-index: 100;    /* Ensures the navbar stays on top of images when scrolling */
+}
+
+#firstnav:hover {
+ color: white;
+ background-color: black;
+ box-shadow: 0 0 35px rgba(255, 223, 0, 0.5);
+}
+
+#logo {
+font-size: 1.5rem;
+font-family: 'Cormorant Garamond', Georgia, serif;
+letter-spacing: 2px;
+color: #d4af37;
+text-transform: uppercase;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+
+
+.controlnav {
+text-decoration: none;
+color: white;
+font-size: 30px;
+cursor: pointer;
+}
+
+.controlnav:hover {
+  color: gold;
+  text-decoration: underline;
+}
+
+
+#firstnav ul {
+ position: absolute;
+ right: 10px;
+ display: flex; /* Makes your nav links sit horizontally instead of stacked */
+ gap: 20px;
+ list-style: none;
+}
+
+
+#overallinputheader {
+ margin-top: 170px;
+ font-size: 4.6rem;
+    margin-bottom: 12px;
+    font-family: 'Cormorant Garamond', serif;
+    color: white;
+    transition: ease-in-out;
+    animation-name: firstanime;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes firstanime {
+ 30%{color: #d4af37;}
+ 60%{font-size: 50px;}
+ 100%{text-decoration: underline;}
+}
+
+#signup-sub {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  color: #cfc9bc;           /* Soft warm cream so it doesn't compete with the white h1 */
+  max-width: 380px;         /* Keeps the line length neat and easy to read */
+  margin: 8px auto 26px;    /* 8px top, auto left/right centers it, 26px space before form */
+  line-height: 1.6;         /* Breathing room between lines */
+  text-align: center;
+}
+
+
+#inputbox {
+ padding: 20px;
+ border: 1px solid rgba(212, 175, 55, 0.45);
+ border-radius: 14px;
+ background-color: black;
+ color: white;
+ width: 40em;
+ height: 23em;
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ transition: ease-in-out;
+}
+
+#inputbox:hover {
+  box-shadow: 0 0 25px rgba(255, 223, 0, 0.5);
+  background-color: black;
+  color: white;
+ transform: translateY(-10px);
+}
+
+.inputheaders {
+ text-align: center;
+ font-size: 1.5rem;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    letter-spacing: 2px;
+    color: #d4af37;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.inputs {
+ padding: 15px 25px;
+ border: 1px solid rgba(212, 175, 55, 0.4);
+ border-radius: 8px;
+ background: #0a2017;
+ color: white;
+ font-size: 15px;
+ margin-bottom: 20px;
+ width: 100%;
+ max-width: 500px;
+ outline: none;
+ transition: all 0.3s ease;
+}
+
+  
+.inputs:focus {
+  border-color: #ffdf00;
+  box-shadow: 0 0 15px rgba(255, 223, 0, 0.5);
+}
+
+#inputbutton1 {
+ background-color: black;
+ border: 1px solid #d4af37;
+ color: #d4af37;
+ padding: 13px 28px;
+ border-radius: 6px;
+ text-decoration: none;
+ font-weight: 500;
+ font-size: 14px;
+ margin-bottom: 10px;
+ letter-spacing: 1px;
+ text-transform: uppercase;
+}
+
+#inputbutton2 {
+ background-color: black;
+ border: 1px solid #d4af37;
+ color: #d4af37;
+ padding: 13px 28px;
+ border-radius: 6px;
+ text-decoration: none;
+ font-weight: 500;
+ font-size: 14px;
+ margin-bottom: 10px;
+ letter-spacing: 1px;
+ text-transform: uppercase;
+ display: none;
+}
